@@ -370,9 +370,9 @@
               <FilePath>.\STARTUP.A51</FilePath>
             </File>
             <File>
-              <FileName>uatt.c</FileName>
+              <FileName>uart.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\uatt.c</FilePath>
+              <FilePath>.\uart.c</FilePath>
             </File>
             <File>
               <FileName>main.c</FileName>

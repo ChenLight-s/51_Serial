@@ -1,4 +1,4 @@
-#include <uart.h>
+#include "uart.h"
 u8 temp=1;
 void main(void)
 {
@@ -6,7 +6,7 @@ void main(void)
 	u8 c[]="\r\n";
 	
 	InitUART();
-	SendOneByte('3');
+	SendOneByte('1');
 	SendStr(b);
 	P0=0x21;	
 	while(1)

@@ -13,7 +13,7 @@
                                                 
                                                 所以，当发送函数中有 while（！TI）；TI=0；既有清除中断标志时，中断中就不用清除了；
                                                 *******/
-#include <uart.h>
+#include "uart.h"
 #include <stdio.h>
 
 /***串口初始化*******/
